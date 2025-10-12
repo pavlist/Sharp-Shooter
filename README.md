@@ -17,7 +17,8 @@ Sharp Shooter is a compact first-person shooter focused on tight weapon feel, re
 
 ## 🎮 Controls
 - Move — WASD  
-- Aim — Mouse  
+- Aim — Mouse
+- Focus - RMB
 - Fire — LMB  
 - Sprint — Left Shift  
 
